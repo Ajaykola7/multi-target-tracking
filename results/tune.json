@@ -1,0 +1,46 @@
+{
+ "Nearest neighbour, one motion model": {
+  "settings": {
+   "acceleration": 1.5,
+   "confirm": [
+    4,
+    5
+   ],
+   "drop": 3
+  },
+  "ospa": 11.465782608321852,
+  "tried": 54,
+  "worst": 21.382861894266647
+ },
+ "Nearest neighbour, IMM": {
+  "settings": {
+   "calm": 0.15,
+   "confirm": [
+    4,
+    5
+   ],
+   "drop": 3
+  },
+  "ospa": 10.964392843357956,
+  "tried": 54,
+  "worst": 20.868373985332056
+ },
+ "Probabilistic, one motion model": {
+  "settings": {
+   "acceleration": 1.5,
+   "report_above": 0.5
+  },
+  "ospa": 9.901978834834313,
+  "tried": 12,
+  "worst": 12.031784447083306
+ },
+ "Probabilistic, IMM": {
+  "settings": {
+   "calm": 0.15,
+   "report_above": 0.5
+  },
+  "ospa": 9.330000367857172,
+  "tried": 12,
+  "worst": 10.744843408835546
+ }
+}

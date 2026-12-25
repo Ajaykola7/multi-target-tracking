@@ -1,0 +1,122 @@
+{
+ "5": {
+  "Nearest neighbour, one motion model": {
+   "kept": 0.475,
+   "swapped": 0.365,
+   "relabelled": 0.145,
+   "lost": 0.015,
+   "apart": 10.605346210949865
+  },
+  "Nearest neighbour, IMM": {
+   "kept": 0.485,
+   "swapped": 0.405,
+   "relabelled": 0.095,
+   "lost": 0.015,
+   "apart": 10.66543441699302
+  },
+  "Probabilistic, one motion model": {
+   "kept": 0.555,
+   "swapped": 0.405,
+   "relabelled": 0.005,
+   "lost": 0.035,
+   "apart": 8.971785452924298
+  },
+  "Probabilistic, IMM": {
+   "kept": 0.605,
+   "swapped": 0.36,
+   "relabelled": 0.0,
+   "lost": 0.035,
+   "apart": 9.50201102796128
+  }
+ },
+ "10": {
+  "Nearest neighbour, one motion model": {
+   "kept": 0.405,
+   "swapped": 0.455,
+   "relabelled": 0.12,
+   "lost": 0.02,
+   "apart": 13.560781371182692
+  },
+  "Nearest neighbour, IMM": {
+   "kept": 0.37,
+   "swapped": 0.485,
+   "relabelled": 0.13,
+   "lost": 0.015,
+   "apart": 14.06057174138128
+  },
+  "Probabilistic, one motion model": {
+   "kept": 0.55,
+   "swapped": 0.405,
+   "relabelled": 0.01,
+   "lost": 0.035,
+   "apart": 12.425778174436237
+  },
+  "Probabilistic, IMM": {
+   "kept": 0.47,
+   "swapped": 0.495,
+   "relabelled": 0.0,
+   "lost": 0.035,
+   "apart": 13.106233948705972
+  }
+ },
+ "20": {
+  "Nearest neighbour, one motion model": {
+   "kept": 0.6,
+   "swapped": 0.235,
+   "relabelled": 0.135,
+   "lost": 0.03,
+   "apart": 21.1602355105684
+  },
+  "Nearest neighbour, IMM": {
+   "kept": 0.615,
+   "swapped": 0.23,
+   "relabelled": 0.13,
+   "lost": 0.025,
+   "apart": 20.836316722747643
+  },
+  "Probabilistic, one motion model": {
+   "kept": 0.555,
+   "swapped": 0.405,
+   "relabelled": 0.005,
+   "lost": 0.035,
+   "apart": 20.848100923938436
+  },
+  "Probabilistic, IMM": {
+   "kept": 0.62,
+   "swapped": 0.345,
+   "relabelled": 0.0,
+   "lost": 0.035,
+   "apart": 20.699034886309867
+  }
+ },
+ "40": {
+  "Nearest neighbour, one motion model": {
+   "kept": 0.84,
+   "swapped": 0.0,
+   "relabelled": 0.14,
+   "lost": 0.02,
+   "apart": 40.038571381191026
+  },
+  "Nearest neighbour, IMM": {
+   "kept": 0.83,
+   "swapped": 0.0,
+   "relabelled": 0.15,
+   "lost": 0.02,
+   "apart": 39.772759670919065
+  },
+  "Probabilistic, one motion model": {
+   "kept": 0.96,
+   "swapped": 0.0,
+   "relabelled": 0.005,
+   "lost": 0.035,
+   "apart": 40.09574499922025
+  },
+  "Probabilistic, IMM": {
+   "kept": 0.965,
+   "swapped": 0.0,
+   "relabelled": 0.0,
+   "lost": 0.035,
+   "apart": 39.8128668126467
+  }
+ }
+}
